@@ -1,0 +1,51 @@
+{
+	"name": "nero-chat",
+	"private": true,
+	"version": "0.0.1",
+	"type": "module",
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "node build",
+		"prepare": "svelte-kit sync || echo ''",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
+		"db:generate": "drizzle-kit generate",
+		"db:push": "drizzle-kit push",
+		"tauri": "tauri",
+		"tauri:dev": "tauri dev",
+		"tauri:build": "tauri build"
+	},
+	"devDependencies": {
+		"@sinclair/typebox": "^0.34.48",
+		"@sveltejs/adapter-auto": "^7.0.0",
+		"@sveltejs/kit": "^2.50.2",
+		"@sveltejs/vite-plugin-svelte": "^6.2.4",
+		"@tauri-apps/cli": "^2.10.1",
+		"@types/better-sqlite3": "^7.6.13",
+		"@types/marked": "^6.0.0",
+		"@types/uuid": "^11.0.0",
+		"@unocss/preset-icons": "^66.6.7",
+		"@unocss/preset-typography": "^66.6.7",
+		"@unocss/preset-uno": "^66.6.7",
+		"@unocss/reset": "^66.6.7",
+		"@unocss/transformer-directives": "^66.6.7",
+		"@unocss/vite": "^66.6.7",
+		"drizzle-kit": "^0.31.10",
+		"svelte": "^5.51.0",
+		"svelte-check": "^4.4.2",
+		"typescript": "^5.9.3",
+		"unocss": "^66.6.7",
+		"vite": "^7.3.1"
+	},
+	"dependencies": {
+		"@sveltejs/adapter-node": "^5.5.4",
+		"@tauri-apps/api": "^2.10.1",
+		"@tauri-apps/plugin-shell": "^2.3.5",
+		"better-sqlite3": "^12.8.0",
+		"drizzle-orm": "^0.45.1",
+		"marked": "^17.0.4",
+		"shiki": "^4.0.2",
+		"uuid": "^13.0.0"
+	}
+}
